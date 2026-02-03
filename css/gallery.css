@@ -269,20 +269,14 @@
   }
   
   .gallery-grid {
-    grid-template-columns: repeat(2, 1fr);
-    grid-auto-rows: 160px;
-    gap: 3px;
-  }
-  
-  .gallery-item.tall,
-  .gallery-item.wide,
-  .gallery-item.large {
-    grid-column: span 1;
-    grid-row: span 1;
+    column-count: 2;
+    column-gap: 3px;
+    display: block; /* Ensure it's block for column-count */
   }
   
   .gallery-item {
     border-radius: 4px;
+    margin-bottom: 3px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12),
                 0 1px 4px rgba(0, 0, 0, 0.08);
   }
@@ -308,13 +302,14 @@
   }
   
   .gallery-grid {
-    grid-template-columns: repeat(2, 1fr);
-    grid-auto-rows: 150px;
-    gap: 3px;
+    column-count: 2;
+    column-gap: 3px;
+    display: block;
   }
   
   .gallery-item {
     border-radius: 4px;
+    margin-bottom: 3px;
     box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12),
                 0 1px 4px rgba(0, 0, 0, 0.08);
   }

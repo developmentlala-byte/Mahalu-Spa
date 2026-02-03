@@ -500,9 +500,20 @@ body.loading {
   }
   .text-wrapper {
     padding: 60px 24px;
+    text-align: center; /* Center text on mobile for better balance */
+    align-items: center;
   }
   .image-wrapper {
-    height: 60vh;
+    height: 50vh; /* Adjust height for better mobile view */
+  }
+}
+
+@media (max-width: 480px) {
+  .image-wrapper {
+    height: 40vh;
+  }
+  .text-wrapper {
+    padding: 40px 20px;
   }
 }
 
@@ -2400,6 +2411,10 @@ body.loading {
 
 /* Mobile (600px) */
 @media (max-width: 600px) {
+  .container {
+    width: 94%;
+    padding: 0 16px;
+  }
   /* Header */
   :root {
     --header-height-desktop: var(--header-height-mobile);

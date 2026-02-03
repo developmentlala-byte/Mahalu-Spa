@@ -429,6 +429,10 @@ body.loading {
   animation: luxuryFadeInUp 1.2s cubic-bezier(0.23, 1, 0.32, 1) 0.25s both;
 }
 
+.test {
+  color: #3b2a23;
+}
+
 /* PAGE SECTION */
 .page-section {
   padding: var(--section-padding) 0;
